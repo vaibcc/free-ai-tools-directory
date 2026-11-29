@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-31%2C733-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-31%2C852-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**31,733 listings · 18 populated categories**
+**31,852 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,669 | [View examples](#ai-agents) |
-| AI security | 1,871 | [View examples](#ai-security) |
-| Audio | 2,043 | [View examples](#audio) |
-| Automation | 1,753 | [View examples](#automation) |
-| Chat assistants | 609 | [View examples](#chat-assistants) |
-| Coding | 2,775 | [View examples](#coding) |
-| Data science | 2,298 | [View examples](#data-science) |
-| Documents | 1,618 | [View examples](#documents) |
-| Education | 708 | [View examples](#education) |
-| Image | 2,311 | [View examples](#image) |
-| Local AI | 2,736 | [View examples](#local-ai) |
-| Multimodal | 1,724 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,623 | [View examples](#rag-and-infrastructure) |
-| Research | 1,131 | [View examples](#research) |
-| Robotics | 1,314 | [View examples](#robotics) |
-| Search | 732 | [View examples](#search) |
-| Translation | 1,257 | [View examples](#translation) |
-| Video | 1,561 | [View examples](#video) |
+| AI agents | 2,684 | [View examples](#ai-agents) |
+| AI security | 1,886 | [View examples](#ai-security) |
+| Audio | 2,045 | [View examples](#audio) |
+| Automation | 1,756 | [View examples](#automation) |
+| Chat assistants | 610 | [View examples](#chat-assistants) |
+| Coding | 2,786 | [View examples](#coding) |
+| Data science | 2,299 | [View examples](#data-science) |
+| Documents | 1,619 | [View examples](#documents) |
+| Education | 712 | [View examples](#education) |
+| Image | 2,314 | [View examples](#image) |
+| Local AI | 2,747 | [View examples](#local-ai) |
+| Multimodal | 1,728 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,632 | [View examples](#rag-and-infrastructure) |
+| Research | 1,133 | [View examples](#research) |
+| Robotics | 1,323 | [View examples](#robotics) |
+| Search | 738 | [View examples](#search) |
+| Translation | 1,270 | [View examples](#translation) |
+| Video | 1,570 | [View examples](#video) |
 
 ## Category highlights
 
@@ -183,11 +183,11 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [12_taxobservatory](https://github.com/dataforgoodfr/12_taxobservatory)
 - [1667](https://github.com/1667-ai/1667)
 - [1Panel](https://github.com/1Panel-dev/1Panel)
+- [24-7-ai-orchestrator](https://github.com/SashaMIT/24-7-ai-orchestrator)
 - [4x3090-llm-benchmarks](https://github.com/alesha-pro/4x3090-llm-benchmarks)
 - [4xV100-qwen38-flash-next-abliterated-128gb-vram](https://github.com/Redhatvale/4xV100-qwen38-flash-next-abliterated-128gb-vram)
 - [9router-auto-free](https://github.com/herliansyah/9router-auto-free)
 - [_y](https://github.com/antryu2b/_y)
-- [a-collection-of-tweaks-and-notes-from-my-cachyos-journey](https://github.com/NishantJLU/a-collection-of-tweaks-and-notes-from-my-cachyos-journey)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
@@ -264,8 +264,8 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [212-Hours-Burmese-Spontaneous-Speech-Data](https://github.com/Nexdata-AI/212-Hours-Burmese-Spontaneous-Speech-Data)
 - [3AM](https://github.com/MaxyLee/3AM)
 - [7290000-Groups--Chinese--Vietnamese-Parallel-Corpus-Data](https://github.com/Nexdata-AI/7290000-Groups--Chinese--Vietnamese-Parallel-Corpus-Data)
+- [aa-translation](https://github.com/k45oo/aa-translation)
 - [aaron-project-hppr](https://github.com/aaronlifenghan/aaron-project-hppr)
-- [aaron-project-lepor](https://github.com/aaronlifenghan/aaron-project-lepor)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
