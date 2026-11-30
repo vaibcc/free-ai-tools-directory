@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-31%2C852-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-32%2C370-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**31,852 listings · 18 populated categories**
+**32,370 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,684 | [View examples](#ai-agents) |
-| AI security | 1,886 | [View examples](#ai-security) |
-| Audio | 2,045 | [View examples](#audio) |
-| Automation | 1,756 | [View examples](#automation) |
-| Chat assistants | 610 | [View examples](#chat-assistants) |
-| Coding | 2,786 | [View examples](#coding) |
-| Data science | 2,299 | [View examples](#data-science) |
-| Documents | 1,619 | [View examples](#documents) |
-| Education | 712 | [View examples](#education) |
-| Image | 2,314 | [View examples](#image) |
-| Local AI | 2,747 | [View examples](#local-ai) |
-| Multimodal | 1,728 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,632 | [View examples](#rag-and-infrastructure) |
-| Research | 1,133 | [View examples](#research) |
-| Robotics | 1,323 | [View examples](#robotics) |
-| Search | 738 | [View examples](#search) |
-| Translation | 1,270 | [View examples](#translation) |
-| Video | 1,570 | [View examples](#video) |
+| AI agents | 2,698 | [View examples](#ai-agents) |
+| AI security | 1,900 | [View examples](#ai-security) |
+| Audio | 2,050 | [View examples](#audio) |
+| Automation | 1,760 | [View examples](#automation) |
+| Chat assistants | 731 | [View examples](#chat-assistants) |
+| Coding | 2,809 | [View examples](#coding) |
+| Data science | 2,302 | [View examples](#data-science) |
+| Documents | 1,625 | [View examples](#documents) |
+| Education | 719 | [View examples](#education) |
+| Image | 2,322 | [View examples](#image) |
+| Local AI | 2,840 | [View examples](#local-ai) |
+| Multimodal | 1,914 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,644 | [View examples](#rag-and-infrastructure) |
+| Research | 1,140 | [View examples](#research) |
+| Robotics | 1,328 | [View examples](#robotics) |
+| Search | 739 | [View examples](#search) |
+| Translation | 1,272 | [View examples](#translation) |
+| Video | 1,577 | [View examples](#video) |
 
 ## Category highlights
 
@@ -102,14 +102,14 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ### Chat assistants
 
+- [-virtual-card-usdt-enterprise-ai-transparency-audit-vcc](https://github.com/borchertnad-creator/-virtual-card-usdt-enterprise-ai-transparency-audit-vcc)
 - [AChat](https://github.com/AprilNEA/AChat)
 - [Activeloop-LangChain-CourseBot](https://github.com/ShruAgarwal/Activeloop-LangChain-CourseBot)
 - [add-ons-samples](https://github.com/googleworkspace/add-ons-samples)
+- [addchat-laravel](https://github.com/classiebit/addchat-laravel)
 - [adrenaline](https://github.com/shobrook/adrenaline)
 - [Adversarial-Learning-for-Neural-Dialogue-Generation-in-Tensorflow](https://github.com/liuyuemaicha/Adversarial-Learning-for-Neural-Dialogue-Generation-in-Tensorflow)
 - [Aetherius_AI_Assistant](https://github.com/libraryofcelsus/Aetherius_AI_Assistant)
-- [AetherLink](https://github.com/1600822305/AetherLink)
-- [agent-craft](https://github.com/Annyfee/agent-craft)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
@@ -194,13 +194,13 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 ### Multimodal
 
 - [-OpenEyes-Live](https://github.com/vfvincentwong2026/-OpenEyes-Live)
+- [2D3MF](https://github.com/aiden200/2D3MF)
 - [A2Summ](https://github.com/boheumd/A2Summ)
 - [AAPL](https://github.com/Gahyeonkim09/AAPL)
 - [ACCIDENT-CVPR-2026](https://github.com/Amey-Thakur/ACCIDENT-CVPR-2026)
 - [ACE-LoRA](https://github.com/icon-lab/ACE-LoRA)
 - [achatbot](https://github.com/ai-bot-pro/achatbot)
 - [ActionEQA_TMLR_2026](https://github.com/ActionEQA/ActionEQA_TMLR_2026)
-- [AdaptVision](https://github.com/AdaptVision/AdaptVision)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
