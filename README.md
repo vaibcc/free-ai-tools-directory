@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-32%2C370-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-32%2C554-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**32,370 listings · 18 populated categories**
+**32,554 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,698 | [View examples](#ai-agents) |
-| AI security | 1,900 | [View examples](#ai-security) |
-| Audio | 2,050 | [View examples](#audio) |
-| Automation | 1,760 | [View examples](#automation) |
-| Chat assistants | 731 | [View examples](#chat-assistants) |
-| Coding | 2,809 | [View examples](#coding) |
-| Data science | 2,302 | [View examples](#data-science) |
-| Documents | 1,625 | [View examples](#documents) |
-| Education | 719 | [View examples](#education) |
-| Image | 2,322 | [View examples](#image) |
-| Local AI | 2,840 | [View examples](#local-ai) |
-| Multimodal | 1,914 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,644 | [View examples](#rag-and-infrastructure) |
-| Research | 1,140 | [View examples](#research) |
-| Robotics | 1,328 | [View examples](#robotics) |
-| Search | 739 | [View examples](#search) |
-| Translation | 1,272 | [View examples](#translation) |
-| Video | 1,577 | [View examples](#video) |
+| AI agents | 2,705 | [View examples](#ai-agents) |
+| AI security | 1,924 | [View examples](#ai-security) |
+| Audio | 2,059 | [View examples](#audio) |
+| Automation | 1,773 | [View examples](#automation) |
+| Chat assistants | 736 | [View examples](#chat-assistants) |
+| Coding | 2,830 | [View examples](#coding) |
+| Data science | 2,306 | [View examples](#data-science) |
+| Documents | 1,631 | [View examples](#documents) |
+| Education | 725 | [View examples](#education) |
+| Image | 2,327 | [View examples](#image) |
+| Local AI | 2,855 | [View examples](#local-ai) |
+| Multimodal | 1,922 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,654 | [View examples](#rag-and-infrastructure) |
+| Research | 1,152 | [View examples](#research) |
+| Robotics | 1,343 | [View examples](#robotics) |
+| Search | 740 | [View examples](#search) |
+| Translation | 1,280 | [View examples](#translation) |
+| Video | 1,592 | [View examples](#video) |
 
 ## Category highlights
 
@@ -68,9 +68,9 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [9router-pro](https://github.com/giienew/9router-pro)
 - [a2a-demos](https://github.com/capiscio/a2a-demos)
 - [A2SPA-Execution-Time-Authorization-for-Agentic-AI-Systems](https://github.com/devincapriola/A2SPA-Execution-Time-Authorization-for-Agentic-AI-Systems)
+- [AACF](https://github.com/adriansaxton/AACF)
 - [AATMF-Adversarial-AI-Threat-Modeling-Framework](https://github.com/SnailSploit/AATMF-Adversarial-AI-Threat-Modeling-Framework)
 - [abeg-app](https://github.com/IfeOlulesi/abeg-app)
-- [academic-students](https://github.com/Noam-Marom/academic-students)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
@@ -220,13 +220,13 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 ### Research
 
 - [.github](https://github.com/compassionate-ai-lab/.github)
+- [100-Days-of-ML-for-Geotechnical-Engineering](https://github.com/riponcm/100-Days-of-ML-for-Geotechnical-Engineering)
 - [18S096SciML](https://github.com/mitmath/18S096SciML)
 - [A-Preamble-to-Automated-Intelligence-Authorization-Topology-and-Identity-Continuity](https://github.com/michaeljb79-ai/A-Preamble-to-Automated-Intelligence-Authorization-Topology-and-Identity-Continuity)
 - [aa_autoencoder_mca](https://github.com/erdc/aa_autoencoder_mca)
 - [AAA](https://github.com/Cinqic-Research/AAA)
 - [academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
 - [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex)
-- [academic-scientific-skill](https://github.com/H66e/academic-scientific-skill)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
