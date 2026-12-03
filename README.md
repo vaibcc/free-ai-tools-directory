@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-32%2C554-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-32%2C727-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**32,554 listings · 18 populated categories**
+**32,727 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,705 | [View examples](#ai-agents) |
-| AI security | 1,924 | [View examples](#ai-security) |
-| Audio | 2,059 | [View examples](#audio) |
-| Automation | 1,773 | [View examples](#automation) |
-| Chat assistants | 736 | [View examples](#chat-assistants) |
-| Coding | 2,830 | [View examples](#coding) |
-| Data science | 2,306 | [View examples](#data-science) |
-| Documents | 1,631 | [View examples](#documents) |
-| Education | 725 | [View examples](#education) |
-| Image | 2,327 | [View examples](#image) |
-| Local AI | 2,855 | [View examples](#local-ai) |
-| Multimodal | 1,922 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,654 | [View examples](#rag-and-infrastructure) |
-| Research | 1,152 | [View examples](#research) |
-| Robotics | 1,343 | [View examples](#robotics) |
-| Search | 740 | [View examples](#search) |
-| Translation | 1,280 | [View examples](#translation) |
-| Video | 1,592 | [View examples](#video) |
+| AI agents | 2,717 | [View examples](#ai-agents) |
+| AI security | 1,937 | [View examples](#ai-security) |
+| Audio | 2,064 | [View examples](#audio) |
+| Automation | 1,790 | [View examples](#automation) |
+| Chat assistants | 740 | [View examples](#chat-assistants) |
+| Coding | 2,850 | [View examples](#coding) |
+| Data science | 2,307 | [View examples](#data-science) |
+| Documents | 1,642 | [View examples](#documents) |
+| Education | 733 | [View examples](#education) |
+| Image | 2,331 | [View examples](#image) |
+| Local AI | 2,873 | [View examples](#local-ai) |
+| Multimodal | 1,927 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,664 | [View examples](#rag-and-infrastructure) |
+| Research | 1,156 | [View examples](#research) |
+| Robotics | 1,368 | [View examples](#robotics) |
+| Search | 741 | [View examples](#search) |
+| Translation | 1,287 | [View examples](#translation) |
+| Video | 1,600 | [View examples](#video) |
 
 ## Category highlights
 
@@ -96,7 +96,7 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [10-ai-social-content-factory](https://github.com/GeorgesMichalakis/10-ai-social-content-factory)
 - [187WEB](https://github.com/LumenHelixLab/187WEB)
 - [1ai-skills](https://github.com/oyi77/1ai-skills)
-- [3kpro-website](https://github.com/3kpro/3kpro-website)
+- [30-days-of-AI-Mastery](https://github.com/CodingRanjith/30-days-of-AI-Mastery)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
@@ -147,13 +147,14 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [Aadhaar-UID-Masking-Tool](https://github.com/Devansh80/Aadhaar-UID-Masking-Tool)
 - [academi_slide](https://github.com/nicolaslpf/academi_slide)
 - [Academical-Paper-Converter-To-Epub](https://github.com/enderonat/Academical-Paper-Converter-To-Epub)
+- [accounting-document-assistant](https://github.com/Nikunj-Gupta-1/accounting-document-assistant)
 - [acrobat-pro-benomir-pdf-workspace](https://github.com/Nkyoko109/acrobat-pro-benomir-pdf-workspace)
-- [acrobat-pro-ranomar-pdf-workspace](https://github.com/Atrophys/acrobat-pro-ranomar-pdf-workspace)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
 ### Education
 
+- [-xuetu](https://github.com/zhouhengyi123/-xuetu)
 - [01player-earth-survival-guide](https://github.com/XiaoSiKe/01player-earth-survival-guide)
 - [11408Advance-mcp](https://github.com/hanserdesu/11408Advance-mcp)
 - [121-tutor](https://github.com/Deepender25/121-tutor)
@@ -161,7 +162,6 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [Acadex-AI-Google-Deepmind](https://github.com/addy100/Acadex-AI-Google-Deepmind)
 - [aceL---AI-learning-platform](https://github.com/IsaacChen89/aceL---AI-learning-platform)
 - [actife](https://github.com/rhaffle87/actife)
-- [Adaptation-Teaching](https://github.com/MonsieurNikko/Adaptation-Teaching)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
