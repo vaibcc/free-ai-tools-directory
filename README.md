@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-33%2C260-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-33%2C393-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**33,260 listings · 18 populated categories**
+**33,393 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,750 | [View examples](#ai-agents) |
-| AI security | 1,992 | [View examples](#ai-security) |
-| Audio | 2,081 | [View examples](#audio) |
-| Automation | 1,830 | [View examples](#automation) |
+| AI agents | 2,763 | [View examples](#ai-agents) |
+| AI security | 2,007 | [View examples](#ai-security) |
+| Audio | 2,085 | [View examples](#audio) |
+| Automation | 1,841 | [View examples](#automation) |
 | Chat assistants | 744 | [View examples](#chat-assistants) |
-| Coding | 2,915 | [View examples](#coding) |
-| Data science | 2,316 | [View examples](#data-science) |
-| Documents | 1,673 | [View examples](#documents) |
-| Education | 763 | [View examples](#education) |
-| Image | 2,342 | [View examples](#image) |
-| Local AI | 2,953 | [View examples](#local-ai) |
-| Multimodal | 1,947 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,690 | [View examples](#rag-and-infrastructure) |
-| Research | 1,172 | [View examples](#research) |
-| Robotics | 1,420 | [View examples](#robotics) |
-| Search | 745 | [View examples](#search) |
-| Translation | 1,297 | [View examples](#translation) |
-| Video | 1,630 | [View examples](#video) |
+| Coding | 2,929 | [View examples](#coding) |
+| Data science | 2,318 | [View examples](#data-science) |
+| Documents | 1,683 | [View examples](#documents) |
+| Education | 769 | [View examples](#education) |
+| Image | 2,345 | [View examples](#image) |
+| Local AI | 2,968 | [View examples](#local-ai) |
+| Multimodal | 1,960 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,694 | [View examples](#rag-and-infrastructure) |
+| Research | 1,175 | [View examples](#research) |
+| Robotics | 1,426 | [View examples](#robotics) |
+| Search | 746 | [View examples](#search) |
+| Translation | 1,299 | [View examples](#translation) |
+| Video | 1,641 | [View examples](#video) |
 
 ## Category highlights
 
