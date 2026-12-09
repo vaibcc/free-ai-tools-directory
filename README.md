@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-33%2C393-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-33%2C540-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**33,393 listings · 18 populated categories**
+**33,540 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,763 | [View examples](#ai-agents) |
-| AI security | 2,007 | [View examples](#ai-security) |
-| Audio | 2,085 | [View examples](#audio) |
-| Automation | 1,841 | [View examples](#automation) |
+| AI agents | 2,769 | [View examples](#ai-agents) |
+| AI security | 2,019 | [View examples](#ai-security) |
+| Audio | 2,089 | [View examples](#audio) |
+| Automation | 1,858 | [View examples](#automation) |
 | Chat assistants | 744 | [View examples](#chat-assistants) |
-| Coding | 2,929 | [View examples](#coding) |
-| Data science | 2,318 | [View examples](#data-science) |
-| Documents | 1,683 | [View examples](#documents) |
-| Education | 769 | [View examples](#education) |
-| Image | 2,345 | [View examples](#image) |
-| Local AI | 2,968 | [View examples](#local-ai) |
-| Multimodal | 1,960 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,694 | [View examples](#rag-and-infrastructure) |
-| Research | 1,175 | [View examples](#research) |
-| Robotics | 1,426 | [View examples](#robotics) |
-| Search | 746 | [View examples](#search) |
+| Coding | 2,939 | [View examples](#coding) |
+| Data science | 2,320 | [View examples](#data-science) |
+| Documents | 1,689 | [View examples](#documents) |
+| Education | 778 | [View examples](#education) |
+| Image | 2,350 | [View examples](#image) |
+| Local AI | 2,993 | [View examples](#local-ai) |
+| Multimodal | 1,966 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,696 | [View examples](#rag-and-infrastructure) |
+| Research | 1,193 | [View examples](#research) |
+| Robotics | 1,436 | [View examples](#robotics) |
+| Search | 747 | [View examples](#search) |
 | Translation | 1,299 | [View examples](#translation) |
-| Video | 1,641 | [View examples](#video) |
+| Video | 1,655 | [View examples](#video) |
 
 ## Category highlights
 
@@ -226,7 +226,7 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [aa_autoencoder_mca](https://github.com/erdc/aa_autoencoder_mca)
 - [AAA](https://github.com/Cinqic-Research/AAA)
 - [academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
-- [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex)
+- [academic-research-skills-agy](https://github.com/aloneowo0/academic-research-skills-agy)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
