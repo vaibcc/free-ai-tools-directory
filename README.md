@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-33%2C686-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-33%2C928-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**33,686 listings · 18 populated categories**
+**33,928 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,781 | [View examples](#ai-agents) |
-| AI security | 2,031 | [View examples](#ai-security) |
-| Audio | 2,096 | [View examples](#audio) |
-| Automation | 1,864 | [View examples](#automation) |
-| Chat assistants | 749 | [View examples](#chat-assistants) |
-| Coding | 2,950 | [View examples](#coding) |
-| Data science | 2,320 | [View examples](#data-science) |
-| Documents | 1,709 | [View examples](#documents) |
-| Education | 783 | [View examples](#education) |
-| Image | 2,351 | [View examples](#image) |
-| Local AI | 3,011 | [View examples](#local-ai) |
-| Multimodal | 1,971 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,706 | [View examples](#rag-and-infrastructure) |
-| Research | 1,201 | [View examples](#research) |
-| Robotics | 1,450 | [View examples](#robotics) |
-| Search | 749 | [View examples](#search) |
-| Translation | 1,303 | [View examples](#translation) |
-| Video | 1,661 | [View examples](#video) |
+| AI agents | 2,791 | [View examples](#ai-agents) |
+| AI security | 2,057 | [View examples](#ai-security) |
+| Audio | 2,104 | [View examples](#audio) |
+| Automation | 1,877 | [View examples](#automation) |
+| Chat assistants | 752 | [View examples](#chat-assistants) |
+| Coding | 2,977 | [View examples](#coding) |
+| Data science | 2,322 | [View examples](#data-science) |
+| Documents | 1,719 | [View examples](#documents) |
+| Education | 797 | [View examples](#education) |
+| Image | 2,356 | [View examples](#image) |
+| Local AI | 3,051 | [View examples](#local-ai) |
+| Multimodal | 1,981 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,725 | [View examples](#rag-and-infrastructure) |
+| Research | 1,208 | [View examples](#research) |
+| Robotics | 1,466 | [View examples](#robotics) |
+| Search | 753 | [View examples](#search) |
+| Translation | 1,311 | [View examples](#translation) |
+| Video | 1,681 | [View examples](#video) |
 
 ## Category highlights
 
@@ -158,10 +158,10 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [01player-earth-survival-guide](https://github.com/XiaoSiKe/01player-earth-survival-guide)
 - [11408Advance-mcp](https://github.com/hanserdesu/11408Advance-mcp)
 - [121-tutor](https://github.com/Deepender25/121-tutor)
+- [22hs-ai](https://github.com/trmoo/22hs-ai)
+- [ab-study-journey](https://github.com/Byz0721/ab-study-journey)
 - [academy-cockpit](https://github.com/C-Moir/academy-cockpit)
 - [Acadex-AI-Google-Deepmind](https://github.com/addy100/Acadex-AI-Google-Deepmind)
-- [aceL---AI-learning-platform](https://github.com/IsaacChen89/aceL---AI-learning-platform)
-- [actife](https://github.com/rhaffle87/actife)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
