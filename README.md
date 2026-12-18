@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-34%2C508-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-34%2C668-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**34,508 listings · 18 populated categories**
+**34,668 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,837 | [View examples](#ai-agents) |
-| AI security | 2,113 | [View examples](#ai-security) |
-| Audio | 2,129 | [View examples](#audio) |
-| Automation | 1,911 | [View examples](#automation) |
-| Chat assistants | 753 | [View examples](#chat-assistants) |
-| Coding | 3,024 | [View examples](#coding) |
-| Data science | 2,335 | [View examples](#data-science) |
-| Documents | 1,754 | [View examples](#documents) |
-| Education | 832 | [View examples](#education) |
-| Image | 2,365 | [View examples](#image) |
-| Local AI | 3,127 | [View examples](#local-ai) |
-| Multimodal | 2,000 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,752 | [View examples](#rag-and-infrastructure) |
-| Research | 1,242 | [View examples](#research) |
-| Robotics | 1,530 | [View examples](#robotics) |
+| AI agents | 2,845 | [View examples](#ai-agents) |
+| AI security | 2,125 | [View examples](#ai-security) |
+| Audio | 2,133 | [View examples](#audio) |
+| Automation | 1,918 | [View examples](#automation) |
+| Chat assistants | 755 | [View examples](#chat-assistants) |
+| Coding | 3,033 | [View examples](#coding) |
+| Data science | 2,336 | [View examples](#data-science) |
+| Documents | 1,767 | [View examples](#documents) |
+| Education | 839 | [View examples](#education) |
+| Image | 2,374 | [View examples](#image) |
+| Local AI | 3,154 | [View examples](#local-ai) |
+| Multimodal | 2,008 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,758 | [View examples](#rag-and-infrastructure) |
+| Research | 1,250 | [View examples](#research) |
+| Robotics | 1,551 | [View examples](#robotics) |
 | Search | 758 | [View examples](#search) |
-| Translation | 1,326 | [View examples](#translation) |
-| Video | 1,720 | [View examples](#video) |
+| Translation | 1,329 | [View examples](#translation) |
+| Video | 1,735 | [View examples](#video) |
 
 ## Category highlights
 
@@ -225,13 +225,14 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [A-Preamble-to-Automated-Intelligence-Authorization-Topology-and-Identity-Continuity](https://github.com/michaeljb79-ai/A-Preamble-to-Automated-Intelligence-Authorization-Topology-and-Identity-Continuity)
 - [aa_autoencoder_mca](https://github.com/erdc/aa_autoencoder_mca)
 - [AAA](https://github.com/Cinqic-Research/AAA)
+- [abliterated-gpt](https://github.com/metaslums-cpu/abliterated-gpt)
 - [academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
-- [academic-research-skills-agy](https://github.com/aloneowo0/academic-research-skills-agy)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
 ### Robotics
 
+- [-MARC-Motion-Aligned-Residual-Correction-](https://github.com/fanzhaorui744/-MARC-Motion-Aligned-Residual-Correction-)
 - [.github](https://github.com/openAMRobot/.github)
 - [.github](https://github.com/Runix-lab/.github)
 - [1000-Segments-6-camera-Egocentric-Embodied-AI-Dataset](https://github.com/Nexdata-AI/1000-Segments-6-camera-Egocentric-Embodied-AI-Dataset)
@@ -239,7 +240,6 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [2025-tactile-whisking](https://github.com/neuroagents-lab/2025-tactile-whisking)
 - [3D-CovDiffusion](https://github.com/crystalccy1/3D-CovDiffusion)
 - [3D-Mem](https://github.com/UMass-Embodied-AGI/3D-Mem)
-- [3d-world-model-guide](https://github.com/IDAdu/3d-world-model-guide)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
