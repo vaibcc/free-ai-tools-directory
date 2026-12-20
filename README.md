@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-34%2C756-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-34%2C857-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**34,756 listings · 18 populated categories**
+**34,857 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,849 | [View examples](#ai-agents) |
-| AI security | 2,133 | [View examples](#ai-security) |
-| Audio | 2,136 | [View examples](#audio) |
-| Automation | 1,924 | [View examples](#automation) |
+| AI agents | 2,856 | [View examples](#ai-agents) |
+| AI security | 2,146 | [View examples](#ai-security) |
+| Audio | 2,137 | [View examples](#audio) |
+| Automation | 1,931 | [View examples](#automation) |
 | Chat assistants | 758 | [View examples](#chat-assistants) |
-| Coding | 3,040 | [View examples](#coding) |
+| Coding | 3,046 | [View examples](#coding) |
 | Data science | 2,338 | [View examples](#data-science) |
-| Documents | 1,772 | [View examples](#documents) |
-| Education | 850 | [View examples](#education) |
-| Image | 2,377 | [View examples](#image) |
-| Local AI | 3,168 | [View examples](#local-ai) |
-| Multimodal | 2,011 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,760 | [View examples](#rag-and-infrastructure) |
-| Research | 1,254 | [View examples](#research) |
-| Robotics | 1,556 | [View examples](#robotics) |
-| Search | 758 | [View examples](#search) |
+| Documents | 1,779 | [View examples](#documents) |
+| Education | 860 | [View examples](#education) |
+| Image | 2,380 | [View examples](#image) |
+| Local AI | 3,186 | [View examples](#local-ai) |
+| Multimodal | 2,016 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,767 | [View examples](#rag-and-infrastructure) |
+| Research | 1,257 | [View examples](#research) |
+| Robotics | 1,563 | [View examples](#robotics) |
+| Search | 759 | [View examples](#search) |
 | Translation | 1,330 | [View examples](#translation) |
-| Video | 1,742 | [View examples](#video) |
+| Video | 1,748 | [View examples](#video) |
 
 ## Category highlights
 
