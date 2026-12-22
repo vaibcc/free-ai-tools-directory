@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-35%2C027-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-35%2C176-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**35,027 listings · 18 populated categories**
+**35,176 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,870 | [View examples](#ai-agents) |
-| AI security | 2,160 | [View examples](#ai-security) |
-| Audio | 2,145 | [View examples](#audio) |
-| Automation | 1,940 | [View examples](#automation) |
-| Chat assistants | 758 | [View examples](#chat-assistants) |
-| Coding | 3,061 | [View examples](#coding) |
-| Data science | 2,341 | [View examples](#data-science) |
-| Documents | 1,786 | [View examples](#documents) |
-| Education | 868 | [View examples](#education) |
-| Image | 2,383 | [View examples](#image) |
-| Local AI | 3,222 | [View examples](#local-ai) |
-| Multimodal | 2,019 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,770 | [View examples](#rag-and-infrastructure) |
-| Research | 1,278 | [View examples](#research) |
-| Robotics | 1,574 | [View examples](#robotics) |
-| Search | 760 | [View examples](#search) |
-| Translation | 1,330 | [View examples](#translation) |
-| Video | 1,762 | [View examples](#video) |
+| AI agents | 2,876 | [View examples](#ai-agents) |
+| AI security | 2,182 | [View examples](#ai-security) |
+| Audio | 2,152 | [View examples](#audio) |
+| Automation | 1,950 | [View examples](#automation) |
+| Chat assistants | 759 | [View examples](#chat-assistants) |
+| Coding | 3,076 | [View examples](#coding) |
+| Data science | 2,344 | [View examples](#data-science) |
+| Documents | 1,794 | [View examples](#documents) |
+| Education | 877 | [View examples](#education) |
+| Image | 2,386 | [View examples](#image) |
+| Local AI | 3,235 | [View examples](#local-ai) |
+| Multimodal | 2,029 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,771 | [View examples](#rag-and-infrastructure) |
+| Research | 1,286 | [View examples](#research) |
+| Robotics | 1,585 | [View examples](#robotics) |
+| Search | 762 | [View examples](#search) |
+| Translation | 1,339 | [View examples](#translation) |
+| Video | 1,773 | [View examples](#video) |
 
 ## Category highlights
 
@@ -182,12 +182,12 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 - [12_taxobservatory](https://github.com/dataforgoodfr/12_taxobservatory)
 - [1667](https://github.com/1667-ai/1667)
+- [170hx-qwen4](https://github.com/leinasi2014/170hx-qwen4)
 - [1CatRT](https://github.com/1CatAI/1CatRT)
 - [1Panel](https://github.com/1Panel-dev/1Panel)
 - [24-7-ai-orchestrator](https://github.com/SashaMIT/24-7-ai-orchestrator)
 - [4x3090-llm-benchmarks](https://github.com/alesha-pro/4x3090-llm-benchmarks)
 - [4xV100-qwen38-flash-next-abliterated-128gb-vram](https://github.com/Redhatvale/4xV100-qwen38-flash-next-abliterated-128gb-vram)
-- [9rain](https://github.com/9rain666/9rain)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
