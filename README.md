@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-35%2C176-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-35%2C331-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**35,176 listings · 18 populated categories**
+**35,331 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,876 | [View examples](#ai-agents) |
-| AI security | 2,182 | [View examples](#ai-security) |
-| Audio | 2,152 | [View examples](#audio) |
-| Automation | 1,950 | [View examples](#automation) |
-| Chat assistants | 759 | [View examples](#chat-assistants) |
-| Coding | 3,076 | [View examples](#coding) |
-| Data science | 2,344 | [View examples](#data-science) |
-| Documents | 1,794 | [View examples](#documents) |
-| Education | 877 | [View examples](#education) |
-| Image | 2,386 | [View examples](#image) |
-| Local AI | 3,235 | [View examples](#local-ai) |
-| Multimodal | 2,029 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,771 | [View examples](#rag-and-infrastructure) |
-| Research | 1,286 | [View examples](#research) |
-| Robotics | 1,585 | [View examples](#robotics) |
-| Search | 762 | [View examples](#search) |
-| Translation | 1,339 | [View examples](#translation) |
-| Video | 1,773 | [View examples](#video) |
+| AI agents | 2,884 | [View examples](#ai-agents) |
+| AI security | 2,201 | [View examples](#ai-security) |
+| Audio | 2,156 | [View examples](#audio) |
+| Automation | 1,955 | [View examples](#automation) |
+| Chat assistants | 763 | [View examples](#chat-assistants) |
+| Coding | 3,086 | [View examples](#coding) |
+| Data science | 2,345 | [View examples](#data-science) |
+| Documents | 1,807 | [View examples](#documents) |
+| Education | 890 | [View examples](#education) |
+| Image | 2,388 | [View examples](#image) |
+| Local AI | 3,258 | [View examples](#local-ai) |
+| Multimodal | 2,036 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,776 | [View examples](#rag-and-infrastructure) |
+| Research | 1,297 | [View examples](#research) |
+| Robotics | 1,599 | [View examples](#robotics) |
+| Search | 763 | [View examples](#search) |
+| Translation | 1,345 | [View examples](#translation) |
+| Video | 1,782 | [View examples](#video) |
 
 ## Category highlights
 
@@ -65,12 +65,12 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 - [.context](https://github.com/forefy/.context)
 - [0day-Rubbish](https://github.com/Exploit-Garbage/0day-Rubbish)
+- [0prompt](https://github.com/12123124/0prompt)
 - [9router-pro](https://github.com/giienew/9router-pro)
 - [a2a-demos](https://github.com/capiscio/a2a-demos)
 - [A2SPA-Execution-Time-Authorization-for-Agentic-AI-Systems](https://github.com/devincapriola/A2SPA-Execution-Time-Authorization-for-Agentic-AI-Systems)
 - [AACF](https://github.com/adriansaxton/AACF)
 - [AATMF-Adversarial-AI-Threat-Modeling-Framework](https://github.com/SnailSploit/AATMF-Adversarial-AI-Threat-Modeling-Framework)
-- [abeg-app](https://github.com/IfeOlulesi/abeg-app)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
@@ -118,11 +118,11 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [-Legacy-ai-session-governance](https://github.com/prompt-templates/-Legacy-ai-session-governance)
 - [-work-journal-skill](https://github.com/Tk1777-sy/-work-journal-skill)
 - [.claude](https://github.com/travisjneuman/.claude)
+- [0xFayruuu-Agent](https://github.com/KenXinDev/0xFayruuu-Agent)
 - [1000x-Agent-Skills](https://github.com/kunalsuri/1000x-Agent-Skills)
 - [10x-Agent-Loop](https://github.com/XiaoLinXiaoZhu/10x-Agent-Loop)
 - [10x-bench-kit](https://github.com/przeprogramowani/10x-bench-kit)
 - [1c-ai-development-kit](https://github.com/Arman-Kudaibergenov/1c-ai-development-kit)
-- [1c_http](https://github.com/ndSpacehead/1c_http)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
@@ -210,10 +210,10 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [0gmem](https://github.com/loganionian/0gmem)
 - [2025-ironman-llmops](https://github.com/hazel-shen/2025-ironman-llmops)
 - [3GPP-Everything](https://github.com/EpisodeYu/3GPP-Everything)
+- [420router](https://github.com/btobiasde/420router)
 - [7-docs](https://github.com/7-docs/7-docs)
 - [9routerx](https://github.com/yanstd888/9routerx)
 - [A-Guide-to-Retrieval-Augmented-LLM](https://github.com/Wang-Shuo/A-Guide-to-Retrieval-Augmented-LLM)
-- [a-mem-mcp-server](https://github.com/tobs-code/a-mem-mcp-server)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
