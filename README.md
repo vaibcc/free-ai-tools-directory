@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-35%2C559-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-35%2C726-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**35,559 listings · 18 populated categories**
+**35,726 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,896 | [View examples](#ai-agents) |
-| AI security | 2,217 | [View examples](#ai-security) |
-| Audio | 2,166 | [View examples](#audio) |
-| Automation | 1,970 | [View examples](#automation) |
+| AI agents | 2,904 | [View examples](#ai-agents) |
+| AI security | 2,225 | [View examples](#ai-security) |
+| Audio | 2,173 | [View examples](#audio) |
+| Automation | 1,977 | [View examples](#automation) |
 | Chat assistants | 766 | [View examples](#chat-assistants) |
-| Coding | 3,104 | [View examples](#coding) |
-| Data science | 2,348 | [View examples](#data-science) |
-| Documents | 1,814 | [View examples](#documents) |
-| Education | 901 | [View examples](#education) |
-| Image | 2,399 | [View examples](#image) |
-| Local AI | 3,303 | [View examples](#local-ai) |
-| Multimodal | 2,041 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,799 | [View examples](#rag-and-infrastructure) |
-| Research | 1,310 | [View examples](#research) |
-| Robotics | 1,615 | [View examples](#robotics) |
-| Search | 765 | [View examples](#search) |
-| Translation | 1,349 | [View examples](#translation) |
-| Video | 1,796 | [View examples](#video) |
+| Coding | 3,114 | [View examples](#coding) |
+| Data science | 2,351 | [View examples](#data-science) |
+| Documents | 1,821 | [View examples](#documents) |
+| Education | 910 | [View examples](#education) |
+| Image | 2,406 | [View examples](#image) |
+| Local AI | 3,321 | [View examples](#local-ai) |
+| Multimodal | 2,068 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,809 | [View examples](#rag-and-infrastructure) |
+| Research | 1,326 | [View examples](#research) |
+| Robotics | 1,628 | [View examples](#robotics) |
+| Search | 767 | [View examples](#search) |
+| Translation | 1,352 | [View examples](#translation) |
+| Video | 1,808 | [View examples](#video) |
 
 ## Category highlights
 
@@ -90,13 +90,13 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 ### Automation
 
 - [-garighor-motors](https://github.com/IamRishiraj1/-garighor-motors)
+- [-ingravity-website](https://github.com/Tchesseludovic17-cloud/-ingravity-website)
 - [.bitsandbrainsai](https://github.com/bitsandbrainsai/.bitsandbrainsai)
 - [.github](https://github.com/DeepRank-AI/.github)
 - [.github](https://github.com/intellwe/.github)
 - [1](https://github.com/kokabr-create/1)
 - [10-ai-social-content-factory](https://github.com/GeorgesMichalakis/10-ai-social-content-factory)
 - [187WEB](https://github.com/LumenHelixLab/187WEB)
-- [1ai-skills](https://github.com/oyi77/1ai-skills)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
@@ -159,9 +159,9 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [11408Advance-mcp](https://github.com/hanserdesu/11408Advance-mcp)
 - [121-tutor](https://github.com/Deepender25/121-tutor)
 - [22hs-ai](https://github.com/trmoo/22hs-ai)
+- [42-learning-skills](https://github.com/SoKusakabe/42-learning-skills)
 - [ab-study-journey](https://github.com/Byz0721/ab-study-journey)
 - [academy-cockpit](https://github.com/C-Moir/academy-cockpit)
-- [Acadex-AI-Google-Deepmind](https://github.com/addy100/Acadex-AI-Google-Deepmind)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
@@ -197,10 +197,10 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [2D3MF](https://github.com/aiden200/2D3MF)
 - [A2Summ](https://github.com/boheumd/A2Summ)
 - [AAPL](https://github.com/Gahyeonkim09/AAPL)
+- [abliterated-large-flash-api](https://github.com/uhysejitareco/abliterated-large-flash-api)
 - [ACCIDENT-CVPR-2026](https://github.com/Amey-Thakur/ACCIDENT-CVPR-2026)
 - [ACE-LoRA](https://github.com/icon-lab/ACE-LoRA)
 - [achatbot](https://github.com/ai-bot-pro/achatbot)
-- [ActionEQA_TMLR_2026](https://github.com/ActionEQA/ActionEQA_TMLR_2026)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
@@ -223,10 +223,10 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [100-Days-of-ML-for-Geotechnical-Engineering](https://github.com/riponcm/100-Days-of-ML-for-Geotechnical-Engineering)
 - [18S096SciML](https://github.com/mitmath/18S096SciML)
 - [A-Preamble-to-Automated-Intelligence-Authorization-Topology-and-Identity-Continuity](https://github.com/michaeljb79-ai/A-Preamble-to-Automated-Intelligence-Authorization-Topology-and-Identity-Continuity)
+- [A-Residual-Attention-Physics-Informed-Neural-Network-for-the-Reconstruction-of-Complex-Structures](https://github.com/Uderwood-TZ/A-Residual-Attention-Physics-Informed-Neural-Network-for-the-Reconstruction-of-Complex-Structures)
 - [aa_autoencoder_mca](https://github.com/erdc/aa_autoencoder_mca)
 - [AAA](https://github.com/Cinqic-Research/AAA)
 - [abliterate-api](https://github.com/ngoducthangqt-maker/abliterate-api)
-- [abliterated-gpt](https://github.com/metaslums-cpu/abliterated-gpt)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
