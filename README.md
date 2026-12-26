@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-35%2C726-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-35%2C866-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**35,726 listings · 18 populated categories**
+**35,866 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,904 | [View examples](#ai-agents) |
-| AI security | 2,225 | [View examples](#ai-security) |
-| Audio | 2,173 | [View examples](#audio) |
-| Automation | 1,977 | [View examples](#automation) |
-| Chat assistants | 766 | [View examples](#chat-assistants) |
-| Coding | 3,114 | [View examples](#coding) |
-| Data science | 2,351 | [View examples](#data-science) |
-| Documents | 1,821 | [View examples](#documents) |
-| Education | 910 | [View examples](#education) |
-| Image | 2,406 | [View examples](#image) |
-| Local AI | 3,321 | [View examples](#local-ai) |
-| Multimodal | 2,068 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,809 | [View examples](#rag-and-infrastructure) |
-| Research | 1,326 | [View examples](#research) |
-| Robotics | 1,628 | [View examples](#robotics) |
+| AI agents | 2,917 | [View examples](#ai-agents) |
+| AI security | 2,235 | [View examples](#ai-security) |
+| Audio | 2,176 | [View examples](#audio) |
+| Automation | 1,985 | [View examples](#automation) |
+| Chat assistants | 767 | [View examples](#chat-assistants) |
+| Coding | 3,123 | [View examples](#coding) |
+| Data science | 2,354 | [View examples](#data-science) |
+| Documents | 1,825 | [View examples](#documents) |
+| Education | 915 | [View examples](#education) |
+| Image | 2,412 | [View examples](#image) |
+| Local AI | 3,345 | [View examples](#local-ai) |
+| Multimodal | 2,090 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,813 | [View examples](#rag-and-infrastructure) |
+| Research | 1,330 | [View examples](#research) |
+| Robotics | 1,642 | [View examples](#robotics) |
 | Search | 767 | [View examples](#search) |
-| Translation | 1,352 | [View examples](#translation) |
-| Video | 1,808 | [View examples](#video) |
+| Translation | 1,354 | [View examples](#translation) |
+| Video | 1,816 | [View examples](#video) |
 
 ## Category highlights
 
@@ -145,10 +145,10 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [4399Register](https://github.com/boluoreg/4399Register)
 - [Aadhaar-Card-OCR](https://github.com/dilippuri/Aadhaar-Card-OCR)
 - [Aadhaar-UID-Masking-Tool](https://github.com/Devansh80/Aadhaar-UID-Masking-Tool)
+- [abbyy-ocr-pro](https://github.com/pcescritorio407-crypto/abbyy-ocr-pro)
 - [academi_slide](https://github.com/nicolaslpf/academi_slide)
 - [Academical-Paper-Converter-To-Epub](https://github.com/enderonat/Academical-Paper-Converter-To-Epub)
 - [accounting-document-assistant](https://github.com/Nikunj-Gupta-1/accounting-document-assistant)
-- [acrobat-pro-benomir-pdf-workspace](https://github.com/Nkyoko109/acrobat-pro-benomir-pdf-workspace)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
@@ -198,9 +198,9 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [A2Summ](https://github.com/boheumd/A2Summ)
 - [AAPL](https://github.com/Gahyeonkim09/AAPL)
 - [abliterated-large-flash-api](https://github.com/uhysejitareco/abliterated-large-flash-api)
+- [abliterated-large-flash-v2-api](https://github.com/uhysejitareco/abliterated-large-flash-v2-api)
 - [ACCIDENT-CVPR-2026](https://github.com/Amey-Thakur/ACCIDENT-CVPR-2026)
 - [ACE-LoRA](https://github.com/icon-lab/ACE-LoRA)
-- [achatbot](https://github.com/ai-bot-pro/achatbot)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
