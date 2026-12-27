@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-35%2C866-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-35%2C991-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**35,866 listings · 18 populated categories**
+**35,991 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,917 | [View examples](#ai-agents) |
-| AI security | 2,235 | [View examples](#ai-security) |
-| Audio | 2,176 | [View examples](#audio) |
-| Automation | 1,985 | [View examples](#automation) |
+| AI agents | 2,923 | [View examples](#ai-agents) |
+| AI security | 2,247 | [View examples](#ai-security) |
+| Audio | 2,181 | [View examples](#audio) |
+| Automation | 1,994 | [View examples](#automation) |
 | Chat assistants | 767 | [View examples](#chat-assistants) |
-| Coding | 3,123 | [View examples](#coding) |
+| Coding | 3,137 | [View examples](#coding) |
 | Data science | 2,354 | [View examples](#data-science) |
-| Documents | 1,825 | [View examples](#documents) |
-| Education | 915 | [View examples](#education) |
-| Image | 2,412 | [View examples](#image) |
-| Local AI | 3,345 | [View examples](#local-ai) |
-| Multimodal | 2,090 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,813 | [View examples](#rag-and-infrastructure) |
-| Research | 1,330 | [View examples](#research) |
-| Robotics | 1,642 | [View examples](#robotics) |
-| Search | 767 | [View examples](#search) |
-| Translation | 1,354 | [View examples](#translation) |
-| Video | 1,816 | [View examples](#video) |
+| Documents | 1,834 | [View examples](#documents) |
+| Education | 929 | [View examples](#education) |
+| Image | 2,416 | [View examples](#image) |
+| Local AI | 3,358 | [View examples](#local-ai) |
+| Multimodal | 2,093 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,819 | [View examples](#rag-and-infrastructure) |
+| Research | 1,337 | [View examples](#research) |
+| Robotics | 1,654 | [View examples](#robotics) |
+| Search | 768 | [View examples](#search) |
+| Translation | 1,357 | [View examples](#translation) |
+| Video | 1,823 | [View examples](#video) |
 
 ## Category highlights
 
@@ -70,7 +70,7 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [a2a-demos](https://github.com/capiscio/a2a-demos)
 - [A2SPA-Execution-Time-Authorization-for-Agentic-AI-Systems](https://github.com/devincapriola/A2SPA-Execution-Time-Authorization-for-Agentic-AI-Systems)
 - [AACF](https://github.com/adriansaxton/AACF)
-- [AATMF-Adversarial-AI-Threat-Modeling-Framework](https://github.com/SnailSploit/AATMF-Adversarial-AI-Threat-Modeling-Framework)
+- [aastf](https://github.com/anonymousAAK/aastf)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
@@ -275,10 +275,10 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [.github](https://github.com/zsky-ai/.github)
 - [.github](https://github.com/aivideoweb/.github)
 - [30x-video](https://github.com/norahe0304-art/30x-video)
+- [3d-animator-lite](https://github.com/codesiddhant/3d-animator-lite)
 - [3d-filmmaking-ads-multimodal-evals](https://github.com/jameswniu/3d-filmmaking-ads-multimodal-evals)
 - [4DAnyone](https://github.com/ant-research/4DAnyone)
 - [4DAnyone](https://github.com/robbyant-research/4DAnyone)
-- [53on-ai-server](https://github.com/53on/53on-ai-server)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
