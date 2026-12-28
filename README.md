@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-35%2C991-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-36%2C127-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**35,991 listings · 18 populated categories**
+**36,127 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,923 | [View examples](#ai-agents) |
-| AI security | 2,247 | [View examples](#ai-security) |
-| Audio | 2,181 | [View examples](#audio) |
-| Automation | 1,994 | [View examples](#automation) |
-| Chat assistants | 767 | [View examples](#chat-assistants) |
-| Coding | 3,137 | [View examples](#coding) |
+| AI agents | 2,931 | [View examples](#ai-agents) |
+| AI security | 2,257 | [View examples](#ai-security) |
+| Audio | 2,188 | [View examples](#audio) |
+| Automation | 2,000 | [View examples](#automation) |
+| Chat assistants | 768 | [View examples](#chat-assistants) |
+| Coding | 3,148 | [View examples](#coding) |
 | Data science | 2,354 | [View examples](#data-science) |
-| Documents | 1,834 | [View examples](#documents) |
-| Education | 929 | [View examples](#education) |
-| Image | 2,416 | [View examples](#image) |
-| Local AI | 3,358 | [View examples](#local-ai) |
-| Multimodal | 2,093 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,819 | [View examples](#rag-and-infrastructure) |
-| Research | 1,337 | [View examples](#research) |
-| Robotics | 1,654 | [View examples](#robotics) |
+| Documents | 1,846 | [View examples](#documents) |
+| Education | 947 | [View examples](#education) |
+| Image | 2,417 | [View examples](#image) |
+| Local AI | 3,372 | [View examples](#local-ai) |
+| Multimodal | 2,098 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,829 | [View examples](#rag-and-infrastructure) |
+| Research | 1,344 | [View examples](#research) |
+| Robotics | 1,665 | [View examples](#robotics) |
 | Search | 768 | [View examples](#search) |
-| Translation | 1,357 | [View examples](#translation) |
-| Video | 1,823 | [View examples](#video) |
+| Translation | 1,362 | [View examples](#translation) |
+| Video | 1,833 | [View examples](#video) |
 
 ## Category highlights
 
@@ -206,6 +206,7 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ### RAG and infrastructure
 
+- [-Multi-AI-Agent](https://github.com/abderrahmane-staili/-Multi-AI-Agent)
 - [.github](https://github.com/openlit/.github)
 - [0gmem](https://github.com/loganionian/0gmem)
 - [2025-ironman-llmops](https://github.com/hazel-shen/2025-ironman-llmops)
@@ -213,7 +214,6 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [420router](https://github.com/btobiasde/420router)
 - [7-docs](https://github.com/7-docs/7-docs)
 - [9routerx](https://github.com/yanstd888/9routerx)
-- [A-Guide-to-Retrieval-Augmented-LLM](https://github.com/Wang-Shuo/A-Guide-to-Retrieval-Augmented-LLM)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
