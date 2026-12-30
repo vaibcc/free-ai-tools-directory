@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-36%2C262-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-36%2C425-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**36,262 listings · 18 populated categories**
+**36,425 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,940 | [View examples](#ai-agents) |
-| AI security | 2,272 | [View examples](#ai-security) |
-| Audio | 2,191 | [View examples](#audio) |
-| Automation | 2,007 | [View examples](#automation) |
-| Chat assistants | 769 | [View examples](#chat-assistants) |
-| Coding | 3,155 | [View examples](#coding) |
-| Data science | 2,358 | [View examples](#data-science) |
-| Documents | 1,859 | [View examples](#documents) |
-| Education | 964 | [View examples](#education) |
-| Image | 2,422 | [View examples](#image) |
-| Local AI | 3,388 | [View examples](#local-ai) |
-| Multimodal | 2,103 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,833 | [View examples](#rag-and-infrastructure) |
-| Research | 1,347 | [View examples](#research) |
-| Robotics | 1,679 | [View examples](#robotics) |
-| Search | 769 | [View examples](#search) |
-| Translation | 1,365 | [View examples](#translation) |
-| Video | 1,841 | [View examples](#video) |
+| AI agents | 2,952 | [View examples](#ai-agents) |
+| AI security | 2,288 | [View examples](#ai-security) |
+| Audio | 2,196 | [View examples](#audio) |
+| Automation | 2,013 | [View examples](#automation) |
+| Chat assistants | 771 | [View examples](#chat-assistants) |
+| Coding | 3,169 | [View examples](#coding) |
+| Data science | 2,364 | [View examples](#data-science) |
+| Documents | 1,886 | [View examples](#documents) |
+| Education | 973 | [View examples](#education) |
+| Image | 2,426 | [View examples](#image) |
+| Local AI | 3,405 | [View examples](#local-ai) |
+| Multimodal | 2,107 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,846 | [View examples](#rag-and-infrastructure) |
+| Research | 1,353 | [View examples](#research) |
+| Robotics | 1,689 | [View examples](#robotics) |
+| Search | 770 | [View examples](#search) |
+| Translation | 1,369 | [View examples](#translation) |
+| Video | 1,848 | [View examples](#video) |
 
 ## Category highlights
 
@@ -145,10 +145,10 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 - [4399Register](https://github.com/boluoreg/4399Register)
 - [Aadhaar-Card-OCR](https://github.com/dilippuri/Aadhaar-Card-OCR)
 - [Aadhaar-UID-Masking-Tool](https://github.com/Devansh80/Aadhaar-UID-Masking-Tool)
+- [abbyy-flexicapture-12-standalone](https://github.com/works-stone/abbyy-flexicapture-12-standalone)
 - [abbyy-ocr-pro](https://github.com/pcescritorio407-crypto/abbyy-ocr-pro)
 - [academi_slide](https://github.com/nicolaslpf/academi_slide)
 - [Academical-Paper-Converter-To-Epub](https://github.com/enderonat/Academical-Paper-Converter-To-Epub)
-- [accounting-document-assistant](https://github.com/Nikunj-Gupta-1/accounting-document-assistant)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
