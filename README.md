@@ -3,7 +3,7 @@
 # Best Free AI Tools Directory
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Catalog-36%2C425-007ec6" alt="Catalog listings">
+  <img src="https://img.shields.io/badge/Catalog-36%2C565-007ec6" alt="Catalog listings">
   <img src="https://img.shields.io/badge/Categories-18-16877c" alt="Populated categories">
   <img src="https://img.shields.io/badge/Updates-Automated-8957e5" alt="Automated updates">
   <img src="https://img.shields.io/badge/Access-Free-238636" alt="Free directory access">
@@ -23,28 +23,28 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 
 ## Catalog overview
 
-**36,425 listings · 18 populated categories**
+**36,565 listings · 18 populated categories**
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| AI agents | 2,952 | [View examples](#ai-agents) |
-| AI security | 2,288 | [View examples](#ai-security) |
-| Audio | 2,196 | [View examples](#audio) |
-| Automation | 2,013 | [View examples](#automation) |
-| Chat assistants | 771 | [View examples](#chat-assistants) |
-| Coding | 3,169 | [View examples](#coding) |
-| Data science | 2,364 | [View examples](#data-science) |
-| Documents | 1,886 | [View examples](#documents) |
-| Education | 973 | [View examples](#education) |
-| Image | 2,426 | [View examples](#image) |
-| Local AI | 3,405 | [View examples](#local-ai) |
-| Multimodal | 2,107 | [View examples](#multimodal) |
-| RAG and infrastructure | 2,846 | [View examples](#rag-and-infrastructure) |
-| Research | 1,353 | [View examples](#research) |
-| Robotics | 1,689 | [View examples](#robotics) |
-| Search | 770 | [View examples](#search) |
-| Translation | 1,369 | [View examples](#translation) |
-| Video | 1,848 | [View examples](#video) |
+| AI agents | 2,965 | [View examples](#ai-agents) |
+| AI security | 2,299 | [View examples](#ai-security) |
+| Audio | 2,204 | [View examples](#audio) |
+| Automation | 2,024 | [View examples](#automation) |
+| Chat assistants | 772 | [View examples](#chat-assistants) |
+| Coding | 3,177 | [View examples](#coding) |
+| Data science | 2,366 | [View examples](#data-science) |
+| Documents | 1,897 | [View examples](#documents) |
+| Education | 991 | [View examples](#education) |
+| Image | 2,430 | [View examples](#image) |
+| Local AI | 3,418 | [View examples](#local-ai) |
+| Multimodal | 2,111 | [View examples](#multimodal) |
+| RAG and infrastructure | 2,852 | [View examples](#rag-and-infrastructure) |
+| Research | 1,357 | [View examples](#research) |
+| Robotics | 1,705 | [View examples](#robotics) |
+| Search | 772 | [View examples](#search) |
+| Translation | 1,371 | [View examples](#translation) |
+| Video | 1,854 | [View examples](#video) |
 
 ## Category highlights
 
@@ -233,13 +233,13 @@ Catalog inclusion does not guarantee that a project is free, actively maintained
 ### Robotics
 
 - [-MARC-Motion-Aligned-Residual-Correction-](https://github.com/fanzhaorui744/-MARC-Motion-Aligned-Residual-Correction-)
+- [-Vayu-Astra-NWaves-Buildathon](https://github.com/mahadevbhutal23-pixel/-Vayu-Astra-NWaves-Buildathon)
 - [.github](https://github.com/openAMRobot/.github)
 - [.github](https://github.com/Runix-lab/.github)
 - [1000-Segments-6-camera-Egocentric-Embodied-AI-Dataset](https://github.com/Nexdata-AI/1000-Segments-6-camera-Egocentric-Embodied-AI-Dataset)
 - [20-watts-was-enough](https://github.com/tekmora/20-watts-was-enough)
 - [2025-tactile-whisking](https://github.com/neuroagents-lab/2025-tactile-whisking)
 - [3D-CovDiffusion](https://github.com/crystalccy1/3D-CovDiffusion)
-- [3D-Mem](https://github.com/UMass-Embodied-AGI/3D-Mem)
 
 [Browse all listings on the website](https://vaibcc.github.io/free-ai-tools-directory/)
 
